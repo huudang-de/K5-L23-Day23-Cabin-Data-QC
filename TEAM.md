@@ -1,6 +1,6 @@
 # Nhóm Day 23 · Cabin Data QC
 
-- Tên nhóm: (điền tên nhóm)
+- Tên nhóm: DTH
 - Level/lớp: L2B
 - URL fork public: https://github.com/huudang-de/K5-L23-Day23-Cabin-Data-QC
 

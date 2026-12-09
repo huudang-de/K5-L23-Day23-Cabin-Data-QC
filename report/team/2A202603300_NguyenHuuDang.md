@@ -2,7 +2,7 @@
 
 - MSSV: 2A202603300
 - Họ và tên: Nguyễn Hữu Đăng
-- Tên nhóm: (điền tên nhóm)
+- Tên nhóm: DTH
 
 ## Phần việc và bằng chứng
 
