@@ -13,4 +13,6 @@
 
 ## Điều rút ra
 
-(Mô tả một cờ cần kiểm tay hoặc một lỗi có thể bỏ lọt sau khi chạy trên `CAB-B01`, và giải thích cách đã xác nhận hoặc xử lý.)
+- Khi chạy `hoso_danh_tinh_co_ban` trên `CAB-B01`, cờ `danh_tinh` báo cho `cab_2019.mp4` (`I-028`) là **cờ nhầm (hợp lệ)** vì cột `ghi_chu` chỉ ghi `"GPS tắt khi thu"` chứ không hề lộ tọa độ thực; trong khi `cab_2252.mp4` (`I-030`) ghi `"GPS 21.0285,105.8542 bãi thử"` mới là **lỗi thật** cần xóa tọa độ.
+- Qua đó thấy rõ nguyên tắc "mỗi dòng report là một câu hỏi": phải mở bảng `manifest.csv` / `phieu_dong_y.csv` kiểm tra giá trị thực tế trước khi xóa hay sửa dữ liệu, tránh lọc mù theo từ khóa.
+- Về lỗi có thể bỏ lọt: các quy tắc regex cơ bản có thể sót tên thật viết thường không dấu hoặc biển số xe; ngoài ra cần luôn rà soát chéo `nguoi_tham_gia.csv` và `chia_tap.csv` để tránh rò rỉ người giữa `train` và `test`.

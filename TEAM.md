@@ -13,7 +13,7 @@
 
 | Việc | Người phụ trách | Bằng chứng |
 | --- | --- | --- |
-| Setup và tích hợp script | Nguyễn Hữu Đăng | |
-| Đối chiếu cờ DMS, OMS và hồ sơ | Cả nhóm (chủ trì: Tuan-Bach, hungnv0903) | |
-| Tổng hợp Ô 4 và quyết định lô | Nguyễn Hữu Đăng | |
-| Soát fork và hồ sơ nộp | Nguyễn Hữu Đăng | |
+| Setup và tích hợp script | Nguyễn Hữu Đăng | `src/kiem_cabin.py`, `r_luyen.csv` (Recall 100%, Precision 83.9%, 40/40đ) |
+| Đối chiếu cờ DMS, OMS và hồ sơ | Cả nhóm (chủ trì: Tuan-Bach, hungnv0903) | `ket-qua/issue_list.csv` (33 cờ đã xác nhận: `I-001`–`I-033`) |
+| Tổng hợp Ô 4 và quyết định lô | Nguyễn Hữu Đăng | `report/team/group_report.md` (quyết định Rework / Hold) |
+| Soát fork và hồ sơ nộp | Nguyễn Hữu Đăng | Fork public `main`, `ket-qua/report_CAB-B01.csv`, đủ 4 báo cáo cá nhân |
