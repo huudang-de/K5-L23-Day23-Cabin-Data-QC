@@ -2,7 +2,7 @@
 
 - MSSV: 2A202603295
 - Họ và tên: Nguyễn Văn Hùng (`hungnv0903`)
-- Tên nhóm: (theo `TEAM.md` · L2)
+- Tên nhóm: DTH (L2B)
 
 ## Phần việc và bằng chứng
 
