@@ -8,8 +8,8 @@
 | --- | --- | --- | --- |
 | 2A202603300 | Nguyễn Hữu Đăng | Setup, TODO-1 & TODO-2 (Hồ sơ), Tổng hợp Ô 4, Soát fork | Bạch Đăng Ngọc Tuấn |
 | 2A202603314 | Bạch Đăng Ngọc Tuấn | TODO-3 & TODO-4 (DMS: Sự kiện & EAR), 5–6 cờ DMS | Nguyễn Hữu Đăng |
-| | hungvu208 | TODO-5 (Bài 3: Điểm mặt), `prompt_ai.md`, 4–5 cờ Bài 3 | hungnv0903 |
-| | hungnv0903 | TODO-6 & TODO-7 (OMS: Mặt nạ & Pose), toàn bộ cờ OMS mức `cao` | hungvu208 |
+| 2A202603306 | Vũ Hữu Hưng | TODO-5 (Bài 3: Điểm mặt), `prompt_ai.md`, 4–5 cờ Bài 3 | hungnv0903 |
+| | hungnv0903 | TODO-6 & TODO-7 (OMS: Mặt nạ & Pose), toàn bộ cờ OMS mức `cao` | Vũ Hữu Hưng |
 
 | Việc | Người phụ trách | Bằng chứng |
 | --- | --- | --- |
