@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,3,Đã nắm vững cách lập kế hoạch thu thập theo yêu cầu ma trận phủ và xử lý ô thiếu trong Day 23 (khau_trang|nang_gat).,Ôn lại tiêu chí cân bằng mẫu theo điều kiện ánh sáng và phụ kiện trước Day 24.
+Synthetic & domain gap,Day 17–18,3,Đã phân biệt rõ vai trò dữ liệu synthetic và triển khai quy tắc cấm lọt synthetic vào tập test trong TODO-2.,Kiểm tra lại cách tạo và lọc dữ liệu synthetic để tránh domain gap khi huấn luyện.
+Pipeline & active learning,Day 19,3,Đã áp dụng vòng lặp máy quét toàn bộ kết hợp người kiểm tra mẫu cờ để tối ưu thời gian QC trên lô CAB-B01.,Xem lại quy trình chọn mẫu ưu tiên mức cao trước khi sang nội dung Day 24.
+Road elements & SVM,Day 20,3,Đã hoàn thành thực hành phân loại và nắm chắc cách đánh giá precision/recall cho bài toán kiểm tra chất lượng.,Đối chiếu lại các trường hợp biên dễ nhầm giữa các lớp trước buổi Day 24.
+Gán nhãn DMS & OMS,Day 21–22,3,Đã hiểu rõ quy ước trái/phải theo ảnh ở Bài 3/4 và phối hợp kiểm chéo toàn bộ cờ DMS và OMS mức cao trên CAB-B01.,Mở xem thêm 3–5 ảnh OMS không bị cờ bằng src/xem.py để rèn phản xạ bắt lỗi thủ công.
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Đã hoàn thành TODO-1 & TODO-2 (đạt 100% recall phần hồ sơ, góp phần đưa script đạt 100% recall / 83.9% precision trên CAB-L01) và chốt Ô 4 + issue_list.csv.",Soát lại tệp nộp LMS (URL fork public và tu_cham_2A202603300.csv) và chuẩn bị bài Day 24.
