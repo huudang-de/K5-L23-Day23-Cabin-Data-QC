@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,3,Đã hoàn thành thu thập và gắn nguồn/metadata đúng quy định ở Day 16.,Ôn lại checklist kiểm nguồn và license trước khi dùng dataset mới.
+Synthetic & domain gap,Day 17–18,3,Đã sinh ảnh synthetic và đánh giá domain gap ở Day 17–18.,Kiểm tra lại phân phối điều kiện ánh sáng khi bổ sung dữ liệu hiếm.
+Pipeline & active learning,Day 19,3,Đã chạy vòng lặp active learning và chọn mẫu khó ở Day 19.,Rà lại ngưỡng lọc mẫu bất định khi áp dụng cho dữ liệu cabin.
+Road elements & SVM,Day 20,3,Đã hoàn thành phân loại/gán nhãn phần tử đường bộ ở Day 20.,Đối chiếu lại quy ước attribute để tránh nhầm giữa các bộ nhãn.
+Gán nhãn DMS & OMS,Day 21–22,3,Đã gán nhãn và kiểm chéo mù DMS (Day 21) và OMS + Pose 17 điểm (Day 22) đạt 0 ERROR.,Kiểm tra kỹ quy ước trái/phải theo ảnh và trạng thái occluded/outside.
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Đã viết TODO-3, TODO-4, phần tuỳ chọn MAR/kịch bản (33/40 bắt buộc trên CAB-L01) và xác nhận 6 cờ DMS trên CAB-B01.",Phối hợp Leader chạy report_CAB-B01.csv tổng hợp và chốt group_report.md.
